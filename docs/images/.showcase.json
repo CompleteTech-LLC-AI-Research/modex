@@ -1,0 +1,124 @@
+{
+ "evidence": {
+  "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+  "inputs": {
+   "description": "Modex — an open, Codex-App-style desktop coding agent (Electron + React) with a CLI, on a shared TypeScript agent engine.",
+   "icon_sha256": "7383e60e4a9d4ca9f270cf800f612aca3ddf3ecc1a49cc5b833947d380d3d3ad",
+   "language": "TypeScript",
+   "license": "MIT",
+   "override_sha256": null,
+   "owner": "CompleteTech-LLC-AI-Research",
+   "repo": "modex",
+   "topics": [
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "codex",
+    "coding-agents",
+    "desktop-app",
+    "electron",
+    "typescript"
+   ],
+   "type": "fork",
+   "visibility": "public"
+  },
+  "missing": [
+   "file:docs/images/card.svg",
+   "generation:docs/images/banner.png",
+   "record:docs/images/card.svg",
+   "staged:docs/images/banner.png"
+  ],
+  "outputs": {
+   "README.md": {
+    "sha256": "37c7920134c9f0baa63fae443d0d461ff63113dcefdad466a2750a80ba90004e"
+   },
+   "docs/images/banner.png": {
+    "sha256": "ec27a58fce3db116037e68e90423665b42dbd41fcd81f70e49f150d6df870fc5"
+   },
+   "docs/screenshots/01-thread-approval.png": {
+    "sha256": "b2e5a2832f921630c7c57e53387a1974ffee084de01d12f72455f31dff2048bb"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 48003,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      99.5,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Node.js"
+    },
+    {
+     "box": [
+      631.5,
+      243.0,
+      80.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Tests"
+    },
+    {
+     "box": [
+      723.6,
+      243.0,
+      147.3,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "CI workflows"
+    }
+   ],
+   "fingerprint": "a87fe34ca4310177a04a8c061b041687329ed9874b4256f14c94f2e85e5940ee",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1399671105,
+   "scale": 1,
+   "sha256": "ec27a58fce3db116037e68e90423665b42dbd41fcd81f70e49f150d6df870fc5",
+   "staged_description": {
+    "live_description_sha256": "ed574c39bbcd159e570e809c5a6d07805647372cba347c8ae947a727e963ab07",
+    "sha256": "204adb7b819b9309deb167cf153bfe49ad3147232b2012d3252273065d906d6a",
+    "text": "Fork of TypeSafeAI/modex."
+   }
+  }
+ },
+ "provenance": {
+  "fingerprint": "3a827c0503e6dd5207dab0515aeb5c762a9549ecd2c5efab6f728dfbbcab10fa",
+  "first_run_at": "2026-11-30T15:11:11Z",
+  "last_changed_at": "2026-11-30T15:11:11Z",
+  "last_run_at": "2026-11-30T15:11:11Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/screenshots/01-thread-approval.png"
+  ],
+  "target": {
+   "id": "CompleteTech-LLC-AI-Research/modex",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
